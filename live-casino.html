@@ -1274,15 +1274,27 @@ function demoAlert(name) {
 }
 </script>
 
-<!-- Ada embed -->
+<!-- Ada embed: one AI agent, Ada Casino branding via the Messaging `branding` setting -->
+<script id="__ada" data-handle="rkirk-gaming-demo" data-lazy src="https://static.ada.support/embed2.js"></script>
 <script>
-  window.adaSettings = {
-    handle: "rkirk-gaming-demo",
-    hideMask: false,
-    metaFields: { demo_client: "Casino" }
-  };
+  (function start() {
+    if (!(window.adaEmbed && window.adaEmbed.start)) return setTimeout(start, 50);
+    window.adaEmbed.start({
+      handle: "rkirk-gaming-demo",
+      hideMask: false,
+      metaFields: { demo_client: "Casino" },
+      branding: {
+        aiAgentName: { en: "Ada Casino" },
+        aiAgentDescription: { en: "Your 24/7 casino assistant" },
+        avatarUrl: "https://richardkirk-ai.github.io/ada-gaming-website/brands/ada-casino-256.png",
+        headerColor: "#BDB3F2",
+        headerTextColor: "#15122B",
+        tintColor: "#7464C8",
+        launcher: { backgroundColor: "#4D4396" }
+      }
+    });
+  })();
 </script>
-<script src="https://static.ada.support/embed2.js" async></script>
 
 </body>
 </html>

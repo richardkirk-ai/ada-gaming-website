@@ -1169,17 +1169,27 @@
 })();
 </script>
 
-<!-- Ada embed -->
+<!-- Ada embed: one AI agent, Ada Bet branding via the Messaging `branding` setting -->
+<script id="__ada" data-handle="rkirk-gaming-demo" data-lazy src="https://static.ada.support/embed2.js"></script>
 <script>
-  window.adaSettings = {
-    handle: "rkirk-gaming-demo",
-    hideMask: false,
-    metaFields: {
-      demo_client: "Sportsbook"
-    }
-  };
+  (function start() {
+    if (!(window.adaEmbed && window.adaEmbed.start)) return setTimeout(start, 50);
+    window.adaEmbed.start({
+      handle: "rkirk-gaming-demo",
+      hideMask: false,
+      metaFields: { demo_client: "Sportsbook" },
+      branding: {
+        aiAgentName: { en: "Ada Bet" },
+        aiAgentDescription: { en: "Your 24/7 betting assistant" },
+        avatarUrl: "https://richardkirk-ai.github.io/ada-gaming-website/brands/ada-bet-256.png",
+        headerColor: "#9FDCD6",
+        headerTextColor: "#0B1A1C",
+        tintColor: "#3F9FA3",
+        launcher: { backgroundColor: "#2C7378" }
+      }
+    });
+  })();
 </script>
-<script src="https://static.ada.support/embed2.js" async></script>
 
 </body>
 </html>

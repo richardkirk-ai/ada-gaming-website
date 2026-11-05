@@ -656,5 +656,26 @@
 </footer>
 
 
+<!-- Ada embed: one AI agent, Ada Gaming branding via the Messaging `branding` setting -->
+<script id="__ada" data-handle="rkirk-gaming-demo" data-lazy src="https://static.ada.support/embed2.js"></script>
+<script>
+  (function start() {
+    if (!(window.adaEmbed && window.adaEmbed.start)) return setTimeout(start, 50);
+    window.adaEmbed.start({
+      handle: "rkirk-gaming-demo",
+      hideMask: false,
+      branding: {
+        aiAgentName: { en: "Betty" },
+        aiAgentDescription: { en: "Your 24/7 AI Support Agent" },
+        avatarUrl: "https://richardkirk-ai.github.io/ada-gaming-website/brands/ada-gaming-256.png",
+        headerColor: "#A6C3EE",
+        headerTextColor: "#0B1420",
+        tintColor: "#5F8DC6",
+        launcher: { backgroundColor: "#3F639A" }
+      }
+    });
+  })();
+</script>
+
 </body>
 </html>
